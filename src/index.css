@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'BaminiLocal';
+  src: local('Bamini'), local('Bamini Plain');
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family:
+      'Inter',
+      'Segoe UI',
+      'Nirmala UI',
+      'Latha',
+      'Noto Sans Tamil',
+      system-ui,
+      -apple-system,
+      sans-serif;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+/* Refined editor textarea scrollbars */
+textarea::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
